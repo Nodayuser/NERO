@@ -1,0 +1,2 @@
+# NERO
+AI companion
